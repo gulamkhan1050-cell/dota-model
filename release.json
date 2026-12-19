@@ -1,8 +1,17 @@
 {
- "version": "3.2",
- "date": "2026-12-16",
- "commit": "c17e9bcb79d707fb9e9f2f41ba6d9924c0aa0691",
+ "version": "3.3",
+ "date": "2026-12-19",
+ "commit": "4913b12d7ebb6bd2afecff1e839be79df46f4e5d",
  "history": [
+  {
+   "version": "3.3",
+   "date": "2026-12-19",
+   "notes": [
+    "Model settings re-checked on the newest 2880 games (27 combinations): the current ones are still the best",
+    "Last 7 days: 269 maps/games, 61.7% picked right",
+    "Data: 7,073 matches, 485 teams, holdout accuracy 64.2% per map"
+   ]
+  },
   {
    "version": "3.2",
    "date": "2026-12-16",
@@ -175,15 +184,6 @@
     "Model retuned on the newest 1892 games: K_PLAYER 20 -> 26, L2 1 -> 3 (log-loss 0.6326 -> 0.6285, accuracy 65.0% -> 64.5%)",
     "Last 7 days: 166 maps/games, 63.9% picked right",
     "Data: 4,732 matches, 451 teams, holdout accuracy 64.5% per map"
-   ]
-  },
-  {
-   "version": "1.3",
-   "date": "2026-10-22",
-   "notes": [
-    "Model settings re-checked on the newest 1890 games (27 combinations): the current ones are still the best",
-    "Last 7 days: 318 maps/games, 65.4% picked right",
-    "Data: 4,714 matches, 452 teams, holdout accuracy 64.9% per map"
    ]
   }
  ]
