@@ -1,8 +1,17 @@
 {
- "version": "3.7",
- "date": "2026-12-31",
- "commit": "fb167209e0352478ec20d4f3855d1c6ad2f71549",
+ "version": "3.8",
+ "date": "2027-01-01",
+ "commit": "06d191a8f67c7040d39382cf367dd0e160dcfeb0",
  "history": [
+  {
+   "version": "3.8",
+   "date": "2027-01-01",
+   "notes": [
+    "Model settings re-checked on the newest 2922 games (27 combinations): the current ones are still the best",
+    "Last 7 days: 283 maps/games, 62.9% picked right",
+    "Data: 7,248 matches, 486 teams, holdout accuracy 64.2% per map"
+   ]
+  },
   {
    "version": "3.7",
    "date": "2026-12-31",
@@ -173,15 +182,6 @@
     "Last 7 days: 193 maps/games, 71.5% picked right",
     "Data: 6,747 matches, 485 teams, holdout accuracy 64.8% per map",
     "Fix: Lineups of tournaments being played now or next are read again every run (stand-ins and swaps mid-event were missed); a failed re-read keeps the old lineup; three training runs a day"
-   ]
-  },
-  {
-   "version": "1.8",
-   "date": "2026-11-05",
-   "notes": [
-    "Model settings re-checked on the newest 2815 games (27 combinations): the current ones are still the best",
-    "Last 7 days: 198 maps/games, 68.2% picked right",
-    "Data: 6,751 matches, 488 teams, holdout accuracy 64.2% per map"
    ]
   }
  ]
